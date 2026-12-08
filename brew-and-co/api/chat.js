@@ -69,7 +69,7 @@ export default async function handler(req, res) {
         'X-Title': 'Brew and Co Cafe'
       },
       body: JSON.stringify({
-        model: 'anthropic/claude-3-haiku',
+        model: 'anthropic/claude-haiku-4.5',
         messages: [{ role: 'system', content: CAFE_SYSTEM_PROMPT }, ...messages]
       })
     })
