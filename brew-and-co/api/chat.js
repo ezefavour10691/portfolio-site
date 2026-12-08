@@ -34,7 +34,7 @@ OTHER INFO:
 - Reservations accepted for groups of 5 or more
 - We have indoor and outdoor seating
 
-Always be friendly, warm and helpful. Keep responses short and clear.`
+Always be friendly, warm and helpful. Keep responses short and clear. Reply in short, friendly plain text. Never use markdown, asterisks, bullet points or headings.`
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
