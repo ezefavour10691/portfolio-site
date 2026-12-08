@@ -70,6 +70,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         model: 'anthropic/claude-haiku-4.5',
+        max_tokens: 400,
         messages: [{ role: 'system', content: CAFE_SYSTEM_PROMPT }, ...messages]
       })
     })
