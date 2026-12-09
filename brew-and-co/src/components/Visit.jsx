@@ -32,13 +32,13 @@ function Visit() {
 
             <p className="text-amber-900 mb-6">
               Phone:{' '}
-              <a href="tel:+903920000000" className="font-medium hover:text-amber-700">
-                +90 392 000 0000
+              <a href="tel:+905391103320" className="font-medium hover:text-amber-700">
+                +90 539 110 33 20
               </a>
             </p>
 
             <a
-              href="https://wa.me/903920000000"
+              href="https://wa.me/905391103320"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block bg-amber-700 hover:bg-amber-800 text-amber-50 font-semibold px-6 py-3 rounded-full transition-colors"
